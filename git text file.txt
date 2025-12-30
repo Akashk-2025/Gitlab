@@ -1,0 +1,30 @@
+$ git config --system user.name "Akash"
+$ git config --system user.email "Akashknayak22@gmail.com"
+$ git config --global user.name "Akash"
+$ git config --global user.email "Akashknayak22@gmail.com"
+$ mkdir gitexp
+$ cd gitexp
+$ git init
+$ nano p1.txt
+$ git add p1.txt
+$ git commit -m "file 1"
+$ git log
+prm 2
+$ git checkout -b feature-branch
+$ nano 2.txt
+$ git add 2.txt
+$ git commit -m "2 file"
+$ git checkout master
+$ git merge feature-branch
+$ git log
+prm 3
+$ nano 3.txt
+$ git add 3.txt
+$ git stash save "file 3 stashed"
+$ git checkout feature-branch
+$ git stash apply
+$ git commit -m "file 3"
+$ git log
+prm4
+
+
